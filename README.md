@@ -30,7 +30,7 @@ CREATE TABLE tasks (
 );
 ```
 
-Set your own MySQL username and password in `getConnection()` in `src/Task2/Model/TaskDAO.java`, recompile, then run:
+Set the `MYSQL_PASSWORD` environment variable to your MySQL password, for example `export MYSQL_PASSWORD='your-password'`. The app connects as `root` (change this in `src/Task2/Model/TaskDAO.java` if needed). Then run:
 
 ```bash
 java -cp "out:path/to/mysql-connector-j.jar" Task2.View.MainGUI

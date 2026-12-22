@@ -77,6 +77,6 @@ public class TaskDAO {
     private static Connection getConnection()
             throws SQLException
     {
-        return DriverManager.getConnection("jdbc:mysql://localhost:3306/task_manager", "root", "DragonBall1!");
+        return DriverManager.getConnection("jdbc:mysql://localhost:3306/task_manager", "root", System.getenv("MYSQL_PASSWORD"));
     }
 }
